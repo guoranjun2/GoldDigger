@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.playwright-cli/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Runtime SQLite state. The schema, migrations, and CSV exports are tracked.
+data/*.sqlite
+data/*.sqlite-*
+
+# Local server and editor artifacts.
+.env
+.vscode/
+.idea/

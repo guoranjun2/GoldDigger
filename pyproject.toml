@@ -1,0 +1,19 @@
+[project]
+name = "gold-digger"
+version = "0.8.0"
+description = "SQLite-backed simulated investment research dashboard."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+gold-digger = "gold_digger.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+gold_digger = ["web/static/*"]

@@ -1,0 +1,5 @@
+platform,display_name,status,bankroll_usd,base_currency,url,notes,created_at
+a-shares,A股,active,10000,USD,,,2026-07-04T19:08:50+08:00
+crypto,虚拟货币,active,10000,USD,,,2026-07-05T18:53:38+08:00
+polymarket,Polymarket,active,10000,USD,,,2026-07-04T19:01:59+08:00
+us-stocks,美股,active,10000,USD,,,2026-07-04T19:08:50+08:00

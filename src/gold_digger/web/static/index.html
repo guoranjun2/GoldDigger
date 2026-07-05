@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GoldDigger</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/app.css">
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.6.0/dist/echarts.min.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="GoldDigger navigation">
+      <a class="brand-card" href="/" aria-label="GoldDigger 总览">
+        <span class="brand-mark">GD</span>
+        <span class="brand-word">GOLD<br>DIGGER</span>
+      </a>
+
+      <nav class="side-nav" aria-label="页面">
+        <p>页面</p>
+        <a class="side-link" data-route="/" href="/"><span>⌂</span>总览</a>
+        <a class="side-link" data-route="/a-shares" href="/a-shares"><span>沪</span>A股</a>
+        <a class="side-link" data-route="/us-stocks" href="/us-stocks"><span>US</span>美股</a>
+        <a class="side-link" data-route="/crypto" href="/crypto"><span>₿</span>虚拟货币</a>
+        <a class="side-link" data-route="/polymarket" href="/polymarket"><span>PM</span>Polymarket</a>
+        <a class="side-link" data-route="/reports" href="/reports"><span>RP</span>报告</a>
+        <a class="side-link" data-route="/strategy" href="/strategy"><span>ST</span>策略</a>
+      </nav>
+
+      <div class="sidebar-tools">
+        <button id="refreshButton" type="button">刷新</button>
+        <button id="exportButton" type="button">导出</button>
+        <span id="statusMessage" class="sidebar-status" aria-live="polite">加载中</span>
+      </div>
+    </aside>
+
+    <div class="content-shell">
+      <main id="pageRoot" class="workspace" aria-live="polite"></main>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
